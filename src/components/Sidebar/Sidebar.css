@@ -11,6 +11,9 @@
 
 .sidebar-nav {
   padding: 14px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
 }
 
 .sidebar-item {
